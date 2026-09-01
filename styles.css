@@ -10,6 +10,8 @@
   --pink-dark: #e0175f;
   --red: #e6122b;
   --red-dark: #b80e22;
+  --green: #0f7a3d;
+  --green-dark: #0a5c2c;
   --text: #17323f;
   --white: #ffffff;
   --shadow: 0 6px 18px rgba(7, 59, 76, 0.15);
@@ -317,6 +319,57 @@ section {
   justify-content: center;
   font-size: 4rem;
   box-shadow: var(--shadow);
+}
+
+/* Holiday section */
+.holiday-section {
+  background: var(--white);
+  border-radius: 20px;
+  padding-top: 2.5rem;
+  padding-bottom: 1rem;
+}
+
+.holiday-section .section-title h2 {
+  color: var(--green-dark);
+}
+
+.holiday-card {
+  border-bottom-color: var(--green);
+}
+
+.holiday-card .badge {
+  background: var(--green);
+}
+
+/* Photo thumbs: let the real photo set its own height instead of the fixed 4/3 placeholder ratio */
+.dessert-thumb img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px 14px 0 0;
+}
+
+.dessert-thumb:has(img) {
+  aspect-ratio: auto;
+  background: none;
+}
+
+.dessert-thumb-split {
+  display: flex;
+}
+
+.dessert-thumb-split img {
+  width: 50%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.dessert-thumb-split img:first-child {
+  border-radius: 14px 0 0 0;
+}
+
+.dessert-thumb-split img:last-child {
+  border-radius: 0 14px 0 0;
 }
 
 /* Notice / info box */
